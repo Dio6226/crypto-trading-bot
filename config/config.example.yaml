@@ -1,0 +1,44 @@
+# 加密货币量化交易系统配置示例
+
+exchange:
+  name: coinbase
+  api_key_name: "YOUR_COINBASE_API_KEY_NAME"
+  private_key: |
+    -----BEGIN EC PRIVATE KEY-----
+    YOUR_PRIVATE_KEY_CONTENT_HERE
+    -----END EC PRIVATE KEY-----
+  portfolio_id: "default"
+
+openai:
+  api_key: "YOUR_OPENAI_API_KEY"
+  model: "gpt-4o-mini"
+  temperature: 0.7
+  max_tokens: 500
+
+trading:
+  symbols:
+    BTC-USD:
+      enabled: true
+      allocation: 0.60
+    ETH-USD:
+      enabled: true
+      allocation: 0.40
+  
+  risk:
+    position_size: 0.20
+    stop_loss_pct: 0.04
+    take_profit_pct: 0.08
+    max_daily_trades: 3
+    max_daily_loss_pct: 0.08
+    min_trade_amount: 20
+  
+  schedule:
+    enabled: true
+    start_hour: 0
+    end_hour: 23
+    timezone: "America/New_York"
+
+logging:
+  level: "INFO"
+  log_to_file: true
+  log_file: "./logs/trading.log"

@@ -1,0 +1,46 @@
+# API Keys & Secrets
+config/config.yaml
+cdp_api_key.json
+*.pem
+*.key
+.env
+
+# Data files
+*.csv
+*.json
+!requirements.txt
+!package.json
+!config.example.yaml
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Mac
+.DS_Store
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+price_chart.png
+optimization_results.json
+historical_data.csv
+backtest_report_*.json
